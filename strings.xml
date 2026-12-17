@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SwapSiswa</string>
+    <string name="app_tagline">Pass it on across UM</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_discovery">Discover</string>
+    <string name="nav_ai_assistant">AI Assistant</string>
+    <string name="nav_create">Post Item</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile &amp; Impact</string>
+
+    <!-- General -->
+    <string name="search_hint">Search textbooks, dorm gear, electronics…</string>
+    <string name="filter_all">All Categories</string>
+    <string name="filter_free">Free Items</string>
+    <string name="filter_swap">Swap Items</string>
+    <string name="filter_low_cost">Low Cost (&lt; RM30)</string>
+</resources>

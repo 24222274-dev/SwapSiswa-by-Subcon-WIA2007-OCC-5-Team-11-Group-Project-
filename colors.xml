@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary - Navy -->
+    <color name="navy_primary">#0B192C</color>
+    <color name="navy_dark">#06101E</color>
+    <color name="navy_light">#1E3E62</color>
+
+    <!-- Brand Secondary - Teal -->
+    <color name="teal_secondary">#0D9488</color>
+    <color name="teal_light">#14B8A6</color>
+    <color name="teal_accent">#06B6D4</color>
+    <color name="teal_soft_bg">#CCFBF1</color>
+
+    <!-- Slate / Neutral Colors -->
+    <color name="slate_50">#F8FAFC</color>
+    <color name="slate_100">#F1F5F9</color>
+    <color name="slate_200">#E2E8F0</color>
+    <color name="slate_300">#CBD5E1</color>
+    <color name="slate_400">#94A3B8</color>
+    <color name="slate_500">#64748B</color>
+    <color name="slate_600">#475569</color>
+    <color name="slate_700">#334155</color>
+    <color name="slate_800">#1E293B</color>
+    <color name="slate_900">#0F172A</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Condition Badge Colors -->
+    <color name="badge_like_new_bg">#DCFCE7</color>
+    <color name="badge_like_new_text">#15803D</color>
+    <color name="badge_good_bg">#E0F2FE</color>
+    <color name="badge_good_text">#0369A1</color>
+    <color name="badge_fair_bg">#FEF3C7</color>
+    <color name="badge_fair_text">#B45309</color>
+
+    <!-- Exchange Mode Badge Colors -->
+    <color name="badge_free_bg">#D1FAE5</color>
+    <color name="badge_free_text">#047857</color>
+    <color name="badge_swap_bg">#EDE9FE</color>
+    <color name="badge_swap_text">#6D28D9</color>
+    <color name="badge_lowcost_bg">#CCFBF1</color>
+    <color name="badge_lowcost_text">#0F766E</color>
+
+    <!-- Handover Status Colors -->
+    <color name="status_requested_bg">#FEF3C7</color>
+    <color name="status_requested_text">#B45309</color>
+    <color name="status_scheduled_bg">#E0F2FE</color>
+    <color name="status_scheduled_text">#0369A1</color>
+    <color name="status_completed_bg">#DCFCE7</color>
+    <color name="status_completed_text">#15803D</color>
+</resources>
